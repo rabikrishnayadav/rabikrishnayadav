@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I’m Rabi Krishna Yadav
+- 👨‍💻 I’m a Web App Developer  
+- 🔥 I love working on Web and Mobile Development  
+- 📚 Currently learning Software Developent
+- 📫 How to reach me: rabikrishnayadav.com.np  
 
-<!--
-**rabikrishnayadav/rabikrishnayadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 Languages and Tools:
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,nodejs,mysql,react,flutter,git" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
